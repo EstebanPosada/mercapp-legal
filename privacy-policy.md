@@ -1,6 +1,6 @@
 # MercApp Privacy Policy
 
-_Last updated: December 2026_
+_Last updated: December 2026 (added advertising)_
 
 MercApp ("the app") is a shopping list app developed by Esteban Posada. This policy explains what data the app handles and how you can control it.
 
@@ -12,18 +12,21 @@ MercApp ("the app") is a shopping list app developed by Esteban Posada. This pol
 
 **Diagnostics and usage.** In release builds the app uses Firebase Crashlytics (crash reports and basic device information such as device model and OS version) and Firebase Analytics (app usage events and an app-instance identifier) to find bugs and improve the app.
 
+**Advertising.** The app shows ads provided by Google AdMob. AdMob may collect and use your device's advertising ID, IP address, device information and ad interaction data to serve and measure ads, and to personalize them if you consent. See [How Google uses information from sites or apps that use our services](https://policies.google.com/technologies/partner-sites). In the European Economic Area and the UK, the app asks for your consent through Google's User Messaging Platform before ads are requested. You can change your choice at any time in **Settings → Privacy settings** (shown when applicable), and you can reset or delete your advertising ID in your Android settings.
+
 **Reminders.** Reminders are scheduled on your device. The app asks for notification permission to show them and restarts them after a device reboot. Reminder scheduling does not send data to us.
 
 ## How we use data
 
 - To provide the app: sign-in, syncing and sharing your lists.
 - To keep the app stable and improve it, using crash and usage data.
+- To show ads through Google AdMob, which helps keep the app free.
 
-We do not sell your data, and we do not use it for advertising.
+We do not sell your data. Your lists, items and account details are not used for advertising.
 
 ## Sharing
 
-Your data is processed by Google (Firebase) as our service provider. Lists you choose to share are visible to the people you share them with. We do not share your data with anyone else, except if required by law.
+Your data is processed by Google (Firebase and AdMob) as our service providers. Lists you choose to share are visible to the people you share them with. We do not share your data with anyone else, except if required by law.
 
 ## Retention and deletion
 
