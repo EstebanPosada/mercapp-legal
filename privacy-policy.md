@@ -32,7 +32,7 @@ Your data is processed by Google (Firebase and AdMob) as our service providers. 
 
 Your data is kept while your account exists. You can delete your account and all its data from **Settings → Delete account** inside the app. Deletion removes your lists, items, prices and account from our servers. Crash and analytics data held by Firebase is retained for a limited period under Google's own policies.
 
-You can also request deletion by emailing the address below.
+You can also request deletion from the web or by email; see [Delete your account and data](account-deletion).
 
 ## Security
 
